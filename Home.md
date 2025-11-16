@@ -61,5 +61,5 @@ released: 2025-11-16
 
 ```bash
 git clone https://github.com/teekay92/NONO_APT_GEN.git
-cd nightmareforge
+cd NONO_APT_GEN
 pip install pycryptodome requests
